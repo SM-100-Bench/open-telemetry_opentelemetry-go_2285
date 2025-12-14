@@ -1,6 +1,6 @@
 module go.opentelemetry.io/otel/sdk
 
-go 1.15
+go 1.24.0
 
 replace go.opentelemetry.io/otel => ../
 
@@ -9,7 +9,16 @@ require (
 	github.com/stretchr/testify v1.7.0
 	go.opentelemetry.io/otel v1.0.1
 	go.opentelemetry.io/otel/trace v1.0.1
-	golang.org/x/sys v0.0.0-20210423185535-09eb48e85fd7
+	golang.org/x/sys v0.39.0
+)
+
+require (
+	github.com/davecgh/go-spew v1.1.0 // indirect
+	github.com/pmezard/go-difflib v1.0.0 // indirect
+	github.com/stretchr/objx v0.1.0 // indirect
+	golang.org/x/xerrors v0.0.0-20191204190536-9bdfabe68543 // indirect
+	gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405 // indirect
+	gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c // indirect
 )
 
 replace go.opentelemetry.io/otel/bridge/opencensus => ../bridge/opencensus
